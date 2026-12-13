@@ -45,7 +45,7 @@
     "recharts": "^3.10.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.3",
+    "@capacitor/cli": "^8.7.1",
     "@tailwindcss/postcss": "^4.3.3",
     "@tauri-apps/cli": "^2.12.4",
     "@types/node": "^26.6.5",
